@@ -1,5 +1,5 @@
 # Map API
 
-OpenLayers is the API used in GetMeals. It was chosen because is free which makes it easily scalable as more user adopt the product.
+OpenLayers is the API used in GetMeals. It was chosen because of its ease of use to implement and customize.
 
 https://openlayers.org/
