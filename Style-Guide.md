@@ -1,4 +1,4 @@
-**# React**
+# React
 
 We are following the Airbnb Style Guide for React unless otherwise noted.
 
