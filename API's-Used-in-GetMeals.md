@@ -1,8 +1,8 @@
 # Map API
 
-Google Maps API used in GetMeals. It was chosen because of its ease of use to implement and customize.
+Google Maps Javascript API is used in GetMeals. It was chosen because of its ease of use to implement and customize.
 
-https://openlayers.org/
+https://developers.google.com/maps/documentation/javascript/reference
 
 # Geocode (Server Side)
 
